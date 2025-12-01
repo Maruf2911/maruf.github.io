@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CMS Admin Panel</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+    .input {
+        @apply w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring focus:border-blue-300;
+    }
+</style>
+
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-6xl mx-auto py-10">
+
+    <h1 class="text-3xl font-bold mb-6 text-center">Website CMS Admin Panel</h1>
+
+    <div class="bg-white p-6 rounded-xl shadow">
+
+        <button onclick="loadData()" class="bg-blue-600 text-white px-4 py-2 rounded mb-4">
+            Load CMS Data
+        </button>
+
+        <div id="cms-area" class="hidden">
+
+            <!-- SITE INFO -->
+            <h2 class="text-xl font-bold mt-6 mb-3">Site Info</h2>
+            <label>Site Title</label>
+            <input id="site_title" class="input mb-3">
+
+            <label>Meta Description</label>
+            <textarea id="meta_description" class="input mb-3"></textarea>
+
+            <label>Footer Text</label>
+            <input id="footer_text" class="input mb-3">
+
+            <!-- HOMEPAGE -->
+            <h2 class="text-xl font-bold mt-6 mb-3">Homepage</h2>
+            <label>Hero Title</label>
+            <input id="hero_title" class="input mb-3">
+
+            <label>Hero Description</label>
+            <textarea id="hero_description" class="input mb-3"></textarea>
+
+
+            <!-- PRODUCTS -->
+            <h2 class="text-xl font-bold mt-6 mb-3">All Products</h2>
+
+            <div id="products"></div>
+
+            <button onclick="saveJSON()" class="bg-green-600 text-white px-6 py-3 rounded mt-6">
+                Save & Download JSON
+            </button>
+
+        </div>
+    </div>
+</div>
+
+
+<script>
+let CMS = null;
+
+// Load site-data.json
+async function loadData() {
+    const res = await fetch("site-data.json");
+    CMS = await res.json();
+
+    document.getElementById("cms-area").classList.remove("hidden");
+
+    document.getElementById("site_title").value = CMS.site_info.title;
+    document.getElementById("meta_description").value = CMS.site_info.meta_description;
+    document.getElementById("footer_text").value = CMS.site_info.footer_text;
+
+    document.getElementById("hero_title").value = CMS.homepage.hero_title;
+    document.getElementById("hero_description").value = CMS.homepage.hero_description;
+
+    loadProducts();
+}
+
+function loadProducts() {
+    const box = document.getElementById("products");
+    box.innerHTML = "";
+
+    CMS.products.forEach(p => {
+        const div = document.createElement("div");
+        div.className = "border p-4 rounded-lg mb-6 bg-gray-50";
+
+        div.innerHTML = `
+            <h3 class="font-bold text-lg mb-2">Product #${p.id} — ${p.title}</h3>
+
+            <label>Title</label>
+            <input class="input mb-2" value="${p.title}" onchange="p.title = this.value">
+
+            <label>Slug</label>
+            <input class="input mb-2" value="${p.slug}" onchange="p.slug = this.value">
+
+            <label>Category</label>
+            <input class="input mb-2" value="${p.category}" onchange="p.category = this.value">
+
+            <label>Min Price</label>
+            <input type="number" class="input mb-2" value="${p.min_price}" onchange="p.min_price = Number(this.value)">
+
+            <label>Max Price</label>
+            <input type="number" class="input mb-2" value="${p.max_price}" onchange="p.max_price = Number(this.value)">
+
+            <label>Badge Color</label>
+            <input class="input mb-2" value="${p.badge_color}" onchange="p.badge_color = this.value">
+
+            <label>Is Sale?</label>
+            <select class="input mb-2" onchange="p.is_sale = (this.value === 'true')">
+                <option value="true" ${p.is_sale ? "selected" : ""}>True</option>
+                <option value="false" ${!p.is_sale ? "selected" : ""}>False</option>
+            </select>
+
+            <label>Short Description</label>
+            <textarea class="input mb-2" onchange="p.short_description = this.value">${p.short_description}</textarea>
+
+            <label>Long Description</label>
+            <textarea class="input mb-2" onchange="p.long_description = this.value">${p.long_description}</textarea>
+
+            <label>Features (comma separated)</label>
+            <textarea class="input mb-2" onchange="p.features = this.value.split(',')">${p.features.join(',')}</textarea>
+        `;
+
+        box.appendChild(div);
+    });
+}
+
+
+// Save → Download JSON
+function saveJSON() {
+
+    CMS.site_info.title = document.getElementById("site_title").value;
+    CMS.site_info.meta_description = document.getElementById("meta_description").value;
+    CMS.site_info.footer_text = document.getElementById("footer_text").value;
+
+    CMS.homepage.hero_title = document.getElementById("hero_title").value;
+    CMS.homepage.hero_description = document.getElementById("hero_description").value;
+
+    const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(CMS, null, 2));
+
+    const dl = document.createElement("a");
+    dl.setAttribute("href", dataStr);
+    dl.setAttribute("download", "site-data.json");
+    dl.click();
+}
+
+</script>
+
+</body>
+</html>

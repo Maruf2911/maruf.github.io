@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuyVerifiedAccount.com - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-gray-50 product-list-page">
+
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center gap-2 cursor-pointer" onclick="window.location.href='index.html'">
+                    <span class="text-blue-600 font-bold text-xl">🛒 BuyVerifiedAccount.com</span>
+                    <span class="ml-1 text-red-500 text-lg">🔥</span>
+                </div>
+
+                <nav class="hidden lg:flex items-center gap-1" id="desktop-nav">
+                    <button class="text-gray-700 hover:text-blue-600 text-sm font-medium px-4 py-2">Shop</button>
+                </nav>
+
+                <div class="flex items-center gap-2">
+                    <button class="p-2 text-gray-600 hover:text-blue-600">
+                        <i data-lucide="search" class="w-5 h-5"></i>
+                    </button>
+                    <button class="p-2 text-gray-600 hover:text-blue-600 relative">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span class="absolute top-0 right-0 bg-blue-600 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+                    </button>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 text-gray-600">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden lg:hidden py-4 border-t border-gray-100">
+                <div class="flex flex-col space-y-2 px-2" id="mobile-nav-items">
+                    </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-white py-12 md:py-16">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-6">
+                We are provide all kinds of PVA Account & Reviews Service
+            </h1>
+            <p class="text-gray-600 text-sm md:text-base max-w-3xl mx-auto leading-relaxed">
+                "Reviews" typically refers to evaluations or assessments of products, services, or experiences...
+            </p>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-900 text-center mb-10">
+                Our Feature Service
+            </h2>
+
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-4 mb-8 flex flex-col md:flex-row gap-4">
+                <div class="relative flex-1">
+                    <i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400"></i>
+                    <input type="text" placeholder="Search products..." class="w-full pl-10 pr-4 py-2 border border-gray-200 rounded-lg focus:outline-none focus:border-blue-500">
+                </div>
+                <select class="border border-gray-200 rounded-lg px-4 py-2 text-sm">
+                    <option>All Categories</option>
+                    <option>Google</option>
+                    <option>Facebook</option>
+                </select>
+            </div>
+
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-gray-100 py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-gray-500 text-sm">Copyright © 2025 BuyVerifiedAccount.com | Developed by <span class="text-blue-600 font-medium">SIBGTS</span></p>
+            <button class="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-full text-sm">
+                <i data-lucide="message-circle" class="w-4 h-4"></i> Contact us
+            </button>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script>
+        // Init Navigation
+        const desktopNav = document.getElementById('desktop-nav');
+        categories.forEach(cat => {
+            const btn = document.createElement('div');
+            btn.className = 'relative group px-3 py-2';
+            btn.innerHTML = `
+                <button class="text-gray-700 hover:text-blue-600 text-sm font-medium flex items-center gap-1">
+                    ${cat.name} <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </button>
+                <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg py-1 hidden group-hover:block border z-50">
+                    ${cat.items.map(item => `<a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">${item}</a>`).join('')}
+                </div>
+            `;
+            desktopNav.insertBefore(btn, desktopNav.lastElementChild);
+        });
+
+        // Render Products
+        const grid = document.getElementById('product-grid');
+        products.forEach(product => {
+            const bgGradient = gradients[product.badge_color] || gradients.blue;
+            const card = document.createElement('div');
+            card.className = "bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 group";
+            
+            card.innerHTML = `
+                <div class="relative bg-gradient-to-br ${bgGradient} p-4 h-48">
+                    ${product.is_sale ? `
+                    <div class="absolute top-3 left-3 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded flex items-center gap-1">
+                        <span class="text-yellow-300">Sale!</span>
+                        <span class="text-[10px] bg-white/20 px-1 rounded">BuyVerifiedAccount</span>
+                    </div>` : ''}
+                    <div class="flex flex-col h-full justify-center items-center text-center">
+                        <h3 class="text-lg font-bold leading-tight text-white mb-4 text-shadow">${product.title}</h3>
+                        <div class="bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 cursor-pointer">ORDER NOW</div>
+                        <div class="text-white/80 text-[8px]">
+                            GROW YOUR BUSINESS WITH US<br/>
+                            <span class="font-semibold">www.BuyVerifiedAccount.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <p class="text-xs text-gray-500 mb-1">${product.category}</p>
+                    <a href="product.html?id=${product.id}" class="font-semibold text-gray-900 mb-2 text-sm hover:text-blue-600 transition-colors block">
+                        ${product.title}
+                    </a>
+                    <div class="flex items-center gap-1 mb-2">
+                        ${renderStars(product.rating)}
+                    </div>
+                    <p class="text-gray-600 text-sm mb-3">
+                        $${product.min_price.toFixed(2)} - $${product.max_price.toFixed(2)}
+                    </p>
+                    <a href="product.html?id=${product.id}" class="block w-full bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-md py-2 text-center text-sm">
+                        Order Now
+                    </a>
+                </div>
+            `;
+            grid.appendChild(card);
+        });
+
+        // Initialize Common Elements
+        initHeader();
+    </script>
+</body>
+</html>

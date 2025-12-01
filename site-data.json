@@ -1,0 +1,590 @@
+{
+  "site_info": {
+    "title": "BuyVerifiedAccount.com",
+    "meta_description": "We provide all kinds of verified accounts and real reviews service.",
+    "footer_text": "Copyright © 2025 BuyVerifiedAccount.com"
+  },
+
+  "homepage": {
+    "hero_title": "We provide all kinds of PVA Accounts & Reviews Service",
+    "hero_description": "High-quality verified accounts, real reviews & safe delivery."
+  },
+
+  "products": [
+
+    {
+      "id": 1,
+      "title": "Buy Google Reviews",
+      "slug": "buy-google-reviews",
+      "category": "Google",
+      "min_price": 10.00,
+      "max_price": 500.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "High quality, non-drop Google reviews from real active profiles.",
+      "long_description": "Boost your business reputation with our authentic Google reviews.",
+      "features": ["100% Non-Drop", "Real Profiles", "Fast Delivery"]
+    },
+
+    {
+      "id": 2,
+      "title": "Buy Negative Google Reviews",
+      "slug": "buy-negative-google-reviews",
+      "category": "Google",
+      "min_price": 15.00,
+      "max_price": 600.00,
+      "badge_color": "red",
+      "is_sale": false,
+      "short_description": "Custom negative reviews for strategic reputation management.",
+      "long_description": "We provide custom-written negative Google reviews for business needs.",
+      "features": ["Confidential", "Custom Comments", "Real IPs"]
+    },
+
+    {
+      "id": 3,
+      "title": "Buy Google 5 Star Reviews",
+      "slug": "buy-google-5-star-reviews",
+      "category": "Google",
+      "min_price": 12.00,
+      "max_price": 550.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "Guaranteed 5-star ratings to improve your local SEO ranking.",
+      "long_description": "Get real 5-star Google reviews that improve SEO.",
+      "features": ["5 Star Guarantee", "Local Guide Profiles", "Geo-Targeted"]
+    },
+
+    {
+      "id": 4,
+      "title": "Buy Old Gmail Accounts",
+      "slug": "buy-old-gmail-accounts",
+      "category": "Google",
+      "min_price": 5.00,
+      "max_price": 100.00,
+      "badge_color": "blue",
+      "is_sale": false,
+      "short_description": "Aged Gmail accounts created years ago. Very stable.",
+      "long_description": "Get aged Gmail accounts for long-term stability.",
+      "features": ["Aged Accounts", "Phone Verified", "Instant Delivery"]
+    },
+
+    {
+      "id": 5,
+      "title": "Buy Google Voice Accounts",
+      "slug": "buy-google-voice-accounts",
+      "category": "Google",
+      "min_price": 8.00,
+      "max_price": 80.00,
+      "badge_color": "green",
+      "is_sale": true,
+      "short_description": "Google Voice numbers ready for calling and texting.",
+      "long_description": "Buy Google Voice accounts with full access.",
+      "features": ["USA Number", "Text/Call Enabled", "Recovery Added"]
+    },
+
+    {
+      "id": 6,
+      "title": "Buy Google Maps Reviews",
+      "slug": "buy-google-maps-reviews",
+      "category": "Google",
+      "min_price": 15.00,
+      "max_price": 450.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "Location-based reviews to boost your map ranking.",
+      "long_description": "Improve map ranking using real, local reviews.",
+      "features": ["Local IPs", "Detailed Comments", "Screenshot Proof"]
+    },
+
+    {
+      "id": 7,
+      "title": "Buy Google Ads Accounts",
+      "slug": "buy-google-ads-accounts",
+      "category": "Google",
+      "min_price": 150.00,
+      "max_price": 500.00,
+      "badge_color": "orange",
+      "is_sale": false,
+      "short_description": "Verified Google Ads accounts with billing history.",
+      "long_description": "Verified Ads Manager accounts with billing setup.",
+      "features": ["Billing Verified", "Campaign Ready", "High Threshold"]
+    },
+
+    {
+      "id": 8,
+      "title": "Buy Facebook Reviews",
+      "slug": "buy-facebook-reviews",
+      "category": "Facebook",
+      "min_price": 10.00,
+      "max_price": 300.00,
+      "badge_color": "indigo",
+      "is_sale": true,
+      "short_description": "Positive recommendations for your Facebook Business Page.",
+      "long_description": "Boost your Facebook Page using real reviews.",
+      "features": ["Real Profiles", "Custom Text", "Slow Delivery"]
+    },
+
+    {
+      "id": 9,
+      "title": "Buy Facebook Accounts",
+      "slug": "buy-facebook-accounts",
+      "category": "Facebook",
+      "min_price": 15.00,
+      "max_price": 200.00,
+      "badge_color": "indigo",
+      "is_sale": false,
+      "short_description": "Aged Facebook accounts with activity history.",
+      "long_description": "Buy Facebook accounts with friends & activity.",
+      "features": ["Marketplace Active", "Friends Included", "2FA Enabled"]
+    },
+
+    {
+      "id": 10,
+      "title": "Buy Facebook Ads Accounts",
+      "slug": "buy-facebook-ads-accounts",
+      "category": "Facebook",
+      "min_price": 100.00,
+      "max_price": 400.00,
+      "badge_color": "indigo",
+      "is_sale": true,
+      "short_description": "Restored and verified Business Manager accounts.",
+      "long_description": "Verified Facebook Ads Accounts ready to run ads.",
+      "features": ["Business Manager", "ID Verified", "No Limits"]
+    },
+
+    {
+      "id": 11,
+      "title": "Buy Instagram Accounts",
+      "slug": "buy-instagram-accounts",
+      "category": "Accounts",
+      "min_price": 20.00,
+      "max_price": 150.00,
+      "badge_color": "pink",
+      "is_sale": true,
+      "short_description": "Aged Instagram accounts with followers.",
+      "long_description": "Buy Instagram accounts with old creation dates.",
+      "features": ["Phone Verified", "Old Creation Date", "Content Posted"]
+    },
+
+    {
+      "id": 12,
+      "title": "Buy Twitter Accounts",
+      "slug": "buy-twitter-accounts",
+      "category": "Accounts",
+      "min_price": 10.00,
+      "max_price": 100.00,
+      "badge_color": "cyan",
+      "is_sale": false,
+      "short_description": "Verified X (Twitter) accounts for marketing.",
+      "long_description": "Verified Twitter accounts for business usage.",
+      "features": ["Email Verified", "Token Access", "NFT Ready"]
+    },
+
+    {
+      "id": 13,
+      "title": "Buy Tinder Account",
+      "slug": "buy-tinder-account",
+      "category": "Accounts",
+      "min_price": 30.00,
+      "max_price": 80.00,
+      "badge_color": "red",
+      "is_sale": false,
+      "short_description": "Aged Tinder accounts for better matching.",
+      "long_description": "High-quality Tinder accounts with verification.",
+      "features": ["Phone Verified", "Gold/Platinum Ready", "Old Age"]
+    },
+
+    {
+      "id": 14,
+      "title": "Buy GitHub Account",
+      "slug": "buy-github-account",
+      "category": "Accounts",
+      "min_price": 25.00,
+      "max_price": 200.00,
+      "badge_color": "gray",
+      "is_sale": true,
+      "short_description": "Aged GitHub accounts with contribution history.",
+      "long_description": "Buy GitHub accounts with commits history.",
+      "features": ["Green Commits", "Repo History", "Student Pack"]
+    },
+
+    {
+      "id": 15,
+      "title": "Buy Trustpilot Reviews",
+      "slug": "buy-trustpilot-reviews",
+      "category": "Reviews",
+      "min_price": 15.00,
+      "max_price": 600.00,
+      "badge_color": "green",
+      "is_sale": true,
+      "short_description": "Verified Trustpilot reviews to boost your trust score.",
+      "long_description": "Boost your Trustpilot rating using real reviewers.",
+      "features": ["Verified Reviewer", "Geo-Targeted", "Replacement Warranty"]
+    },
+
+    {
+      "id": 16,
+      "title": "Buy Tripadvisor Reviews",
+      "slug": "buy-tripadvisor-reviews",
+      "category": "Reviews",
+      "min_price": 20.00,
+      "max_price": 400.00,
+      "badge_color": "green",
+      "is_sale": false,
+      "short_description": "Reviews for hotels and restaurants on Tripadvisor.",
+      "long_description": "Boost tourist trust using real travel reviews.",
+      "features": ["Traveler Profiles", "Photo Reviews", "Safe Method"]
+    },
+
+    {
+      "id": 17,
+      "title": "Buy Glassdoor Reviews",
+      "slug": "buy-glassdoor-reviews",
+      "category": "Reviews",
+      "min_price": 25.00,
+      "max_price": 500.00,
+      "badge_color": "green",
+      "is_sale": true,
+      "short_description": "Improve your employer branding with Glassdoor reviews.",
+      "long_description": "Get Glassdoor employee reviews safely.",
+      "features": ["Employee Profiles", "Detailed Feedback", "Approval Guarantee"]
+    },
+
+    {
+      "id": 18,
+      "title": "Buy Amazon Reviews",
+      "slug": "buy-amazon-reviews",
+      "category": "Reviews",
+      "min_price": 15.00,
+      "max_price": 1000.00,
+      "badge_color": "orange",
+      "is_sale": true,
+      "short_description": "Verified purchase reviews for Amazon products.",
+      "long_description": "Real verified Amazon reviews to boost ranking.",
+      "features": ["Verified Purchase", "Keyword Targeted", "Ranking Boost"]
+    },
+
+    {
+      "id": 19,
+      "title": "Buy Yelp Reviews",
+      "slug": "buy-yelp-reviews",
+      "category": "Reviews",
+      "min_price": 30.00,
+      "max_price": 700.00,
+      "badge_color": "red",
+      "is_sale": false,
+      "short_description": "Elite Yelp reviews that stick to the recommended section.",
+      "long_description": "Get Yelp reviews from elite profiles.",
+      "features": ["Elite Profiles", "Local IPs", "Stick Guarantee"]
+    },
+
+    {
+      "id": 20,
+      "title": "Buy Verified Kraken Accounts",
+      "slug": "buy-verified-kraken-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 150.00,
+      "max_price": 400.00,
+      "badge_color": "purple",
+      "is_sale": true,
+      "short_description": "Tier 3 verified Kraken account with documents.",
+      "long_description": "Buy fully verified Kraken crypto trading accounts.",
+      "features": ["Full Access", "Docs Included", "High Limits"]
+    }
+    ,
+    {
+      "id": 21,
+      "title": "Buy ClickBank Account",
+      "slug": "buy-clickbank-account",
+      "category": "Bank & Crypto",
+      "min_price": 50.00,
+      "max_price": 150.00,
+      "badge_color": "red",
+      "is_sale": false,
+      "short_description": "Ready to use ClickBank affiliate accounts.",
+      "long_description": "Buy ClickBank accounts verified and ready for affiliate marketing.",
+      "features": ["Marketplace Active", "ID Verified", "Payment Ready"]
+    },
+
+    {
+      "id": 22,
+      "title": "Buy Verified KuCoin Account",
+      "slug": "buy-verified-kucoin-account",
+      "category": "Bank & Crypto",
+      "min_price": 120.00,
+      "max_price": 300.00,
+      "badge_color": "green",
+      "is_sale": true,
+      "short_description": "Fully KYC verified KuCoin trading account.",
+      "long_description": "Buy KuCoin accounts with completed KYC and email access.",
+      "features": ["KYC Passed", "Email Access", "2FA Off"]
+    },
+
+    {
+      "id": 23,
+      "title": "Buy Verified Neteller Accounts",
+      "slug": "buy-verified-neteller-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 60.00,
+      "max_price": 200.00,
+      "badge_color": "green",
+      "is_sale": false,
+      "short_description": "VIP Neteller accounts for secure transactions.",
+      "long_description": "Fully verified Neteller accounts with documents.",
+      "features": ["VIP Status", "Multi-Currency", "Docs Provided"]
+    },
+
+    {
+      "id": 24,
+      "title": "Buy Verified Wise Accounts",
+      "slug": "buy-verified-wise-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 100.00,
+      "max_price": 350.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "Personal and Business Wise accounts (TransferWise).",
+      "long_description": "Wise accounts fully verified with bank details.",
+      "features": ["Bank Details", "Card Available", "Full Access"]
+    },
+
+    {
+      "id": 25,
+      "title": "Buy Verified ByBit Accounts",
+      "slug": "buy-verified-bybit-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 130.00,
+      "max_price": 280.00,
+      "badge_color": "orange",
+      "is_sale": true,
+      "short_description": "Level 2 Verified ByBit accounts for crypto trading.",
+      "long_description": "Buy verified ByBit trading accounts ready for P2P.",
+      "features": ["Level 2 KYC", "P2P Enabled", "Email Access"]
+    },
+
+    {
+      "id": 26,
+      "title": "Buy Walmart Seller Account",
+      "slug": "buy-walmart-seller-account",
+      "category": "Bank & Crypto",
+      "min_price": 500.00,
+      "max_price": 1500.00,
+      "badge_color": "blue",
+      "is_sale": false,
+      "short_description": "Approved Walmart Seller Center accounts.",
+      "long_description": "Buy verified Walmart Seller accounts ready to list products.",
+      "features": ["Seller Approved", "Tax Verified", "Ready to List"]
+    },
+
+    {
+      "id": 27,
+      "title": "Buy WeChat Account",
+      "slug": "buy-wechat-account",
+      "category": "Bank & Crypto",
+      "min_price": 20.00,
+      "max_price": 80.00,
+      "badge_color": "green",
+      "is_sale": true,
+      "short_description": "Aged WeChat accounts with wallet enabled.",
+      "long_description": "Buy verified WeChat accounts with wallet activated.",
+      "features": ["Scan Verified", "Wallet Active", "Old Account"]
+    },
+
+    {
+      "id": 28,
+      "title": "Buy MoonPay Account",
+      "slug": "buy-moonpay-account",
+      "category": "Bank & Crypto",
+      "min_price": 90.00,
+      "max_price": 200.00,
+      "badge_color": "purple",
+      "is_sale": false,
+      "short_description": "Verified MoonPay for easy crypto purchases.",
+      "long_description": "Buy MoonPay accounts verified with ID and card linked.",
+      "features": ["Identity Verified", "Card Linked", "Full Info"]
+    },
+
+    {
+      "id": 29,
+      "title": "Buy Verified Bluebird Accounts",
+      "slug": "buy-verified-bluebird-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 80.00,
+      "max_price": 250.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "Amex Bluebird bank accounts with login access.",
+      "long_description": "Verified Bluebird accounts with virtual card access.",
+      "features": ["Virtual Card", "Email Access", "SSN Verified"]
+    },
+
+    {
+      "id": 30,
+      "title": "Buy Verified Binance Account",
+      "slug": "buy-verified-binance-account",
+      "category": "Bank & Crypto",
+      "min_price": 150.00,
+      "max_price": 500.00,
+      "badge_color": "orange",
+      "is_sale": true,
+      "short_description": "Binance Plus Verified accounts with high limits.",
+      "long_description": "Buy Binance accounts verified with full documents.",
+      "features": ["Plus Verified", "P2P Ready", "Full Documents"]
+    },
+
+    {
+      "id": 31,
+      "title": "Buy Verified Paxful Accounts",
+      "slug": "buy-verified-paxful-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 70.00,
+      "max_price": 200.00,
+      "badge_color": "cyan",
+      "is_sale": false,
+      "short_description": "Verified Paxful accounts for P2P trading.",
+      "long_description": "Get Paxful accounts fully verified with phone & email.",
+      "features": ["ID Verified", "Phone Verified", "Email Access"]
+    },
+
+    {
+      "id": 32,
+      "title": "Buy Verified Coinbase Accounts",
+      "slug": "buy-verified-coinbase-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 180.00,
+      "max_price": 600.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "Level 3 Verified Coinbase accounts.",
+      "long_description": "Buy verified Coinbase accounts with bank linked.",
+      "features": ["High Limits", "Bank Linked", "DL/ID Provided"]
+    },
+
+    {
+      "id": 33,
+      "title": "Buy Verified Cash App Accounts",
+      "slug": "buy-verified-cash-app-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 100.00,
+      "max_price": 400.00,
+      "badge_color": "green",
+      "is_sale": true,
+      "short_description": "BTC enabled Cash App accounts (USA/UK).",
+      "long_description": "Buy Cash App accounts verified with SSN & BTC enabled.",
+      "features": ["BTC Enabled", "Card Enabled", "SSN Verified"]
+    },
+
+    {
+      "id": 34,
+      "title": "Buy Verified PayPal Accounts",
+      "slug": "buy-verified-paypal-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 50.00,
+      "max_price": 300.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "Personal and Business PayPal accounts (US/EU).",
+      "long_description": "Buy verified PayPal accounts with bank & card added.",
+      "features": ["Bank Attached", "Card Attached", "Phone Verified"]
+    },
+
+    {
+      "id": 35,
+      "title": "Buy Verified Payeer Accounts",
+      "slug": "buy-verified-payeer-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 40.00,
+      "max_price": 150.00,
+      "badge_color": "blue",
+      "is_sale": false,
+      "short_description": "Verified Payeer wallets for international transfer.",
+      "long_description": "Buy Payeer accounts verified with documents.",
+      "features": ["Fully Verified", "Docs Included", "Instant Delivery"]
+    },
+
+    {
+      "id": 36,
+      "title": "Buy Verified Perfect Money Account",
+      "slug": "buy-verified-perfect-money-account",
+      "category": "Bank & Crypto",
+      "min_price": 50.00,
+      "max_price": 120.00,
+      "badge_color": "red",
+      "is_sale": true,
+      "short_description": "Verified Perfect Money accounts (US/EU).",
+      "long_description": "Perfect Money accounts verified with phone & address.",
+      "features": ["Phone Verified", "Address Verified", "Full Access"]
+    },
+
+    {
+      "id": 37,
+      "title": "Buy Verified Payoneer Account",
+      "slug": "buy-verified-payoneer-account",
+      "category": "Bank & Crypto",
+      "min_price": 100.00,
+      "max_price": 350.00,
+      "badge_color": "orange",
+      "is_sale": true,
+      "short_description": "Verified Payoneer with Global Payment Service.",
+      "long_description": "Buy fully verified Payoneer accounts with card.",
+      "features": ["Card Available", "Bank Accounts", "ID Verified"]
+    },
+
+    {
+      "id": 38,
+      "title": "Buy Naver Accounts",
+      "slug": "buy-naver-accounts",
+      "category": "Bank & Crypto",
+      "min_price": 15.00,
+      "max_price": 60.00,
+      "badge_color": "green",
+      "is_sale": false,
+      "short_description": "Real Name Verified Naver accounts (Korea).",
+      "long_description": "Buy Korean Naver accounts with real-name verification.",
+      "features": ["Real Name", "Blog Enabled", "Cafe Access"]
+    },
+
+    {
+      "id": 39,
+      "title": "Buy Verified eBay Account",
+      "slug": "buy-verified-ebay-account",
+      "category": "Bank & Crypto",
+      "min_price": 80.00,
+      "max_price": 400.00,
+      "badge_color": "red",
+      "is_sale": true,
+      "short_description": "Seller accounts with high selling limits.",
+      "long_description": "Buy eBay seller accounts with feedback score.",
+      "features": ["Seller Active", "Feedback Score", "Limits Raised"]
+    },
+
+    {
+      "id": 40,
+      "title": "Buy Verified FTX Account",
+      "slug": "buy-verified-ftx-account",
+      "category": "Bank & Crypto",
+      "min_price": 100.00,
+      "max_price": 250.00,
+      "badge_color": "cyan",
+      "is_sale": false,
+      "short_description": "Legacy Verified FTX accounts.",
+      "long_description": "FTX verified accounts for special use cases.",
+      "features": ["Level 2 KYC", "History Available", "Full Access"]
+    },
+
+    {
+      "id": 41,
+      "title": "Buy Verified Webmoney Account",
+      "slug": "buy-verified-webmoney-account",
+      "category": "Bank & Crypto",
+      "min_price": 60.00,
+      "max_price": 180.00,
+      "badge_color": "blue",
+      "is_sale": true,
+      "short_description": "Formal Passport Webmoney (WMZ) accounts.",
+      "long_description": "Buy Webmoney accounts with Formal Passport verification.",
+      "features": ["Formal Passport", "PhotoID Verified", "Secure"]
+    }
+
+  ]
+}
